@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>League History · Fantasy Superbowl League</title>
+  <meta name="description" content="Every Fantasy Superbowl champion and full final standings for every season.">
+  <link rel="icon" href="assets/img/superbowlicon2.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script src="assets/js/theme.js"></script>
+</head>
+<body data-page="history">
+  <header id="site-header"></header>
+  <main>
+    <div class="wrap" id="app">
+      <div class="page-title"><h1>League history</h1><p>Every champion, every podium and the full final standings for every season on record.</p></div>
+      <section class="section"><div class="section-head"><h2>Trophy case</h2><span class="muted small">Click a column to sort</span></div><div id="trophy"></div></section>
+      <section class="section"><div class="section-head"><h2>Champions</h2></div><div class="champ-grid" id="champs"></div>
+        <p class="muted small" style="margin-top:.75rem">The league was founded in 2006. Results for the 2006 and 2007 seasons weren't kept.</p></section>
+      <section class="section" id="season-section"><div class="section-head"><h2>Season explorer</h2><label class="ctl">Season <select id="season-pick"></select></label></div><div id="season-view"></div></section>
+    </div>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="data/league.js"></script>
+  <script src="data/details.js"></script>
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/widgets.js"></script>
+  <script src="assets/js/history.js"></script>
+</body>
+</html>

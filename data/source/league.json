@@ -1,0 +1,250 @@
+{
+ "name": "Fantasy Superbowl",
+ "tagline": "Keeper league. Est. 2006. Binghamton, NY.",
+ "founded": 2006,
+ "currentSleeperLeagueId": "1378779415923675136",
+ "yahooArchiveUrl": "https://football.fantasysports.yahoo.com/league/fantasysuperbowlvi/2021",
+ "pointsByFinish": {
+  "1": 1000,
+  "2": 500,
+  "3": 400,
+  "4": 300,
+  "5": 200,
+  "6": 100
+ },
+ "weightedDecay": 0.1,
+ "managers": [
+  {
+   "id": "jj",
+   "name": "JJ",
+   "team": "Los Angeles Rams",
+   "sleeper": [
+    "drfantasysports"
+   ]
+  },
+  {
+   "id": "nathan-lopreste",
+   "name": "Nathan Lopreste",
+   "team": "Buffalo Bills",
+   "sleeper": []
+  },
+  {
+   "id": "dana",
+   "name": "Dana",
+   "team": "Pittsburgh Steelers",
+   "sleeper": []
+  },
+  {
+   "id": "nick-gb",
+   "name": "nick-GB",
+   "team": "Green Bay Packers",
+   "sleeper": []
+  },
+  {
+   "id": "jimmy-campbell",
+   "name": "jimmy campbell",
+   "team": "Indianapolis Colts",
+   "sleeper": []
+  },
+  {
+   "id": "mr-pat",
+   "name": "Mr. Pat",
+   "team": "Miami Dolphins",
+   "sleeper": []
+  },
+  {
+   "id": "dave-w",
+   "name": "dave w",
+   "team": "New York Giants",
+   "sleeper": []
+  },
+  {
+   "id": "karim",
+   "name": "Karim",
+   "team": "Philadelphia Eagles",
+   "sleeper": [
+    "themaximus77"
+   ]
+  },
+  {
+   "id": "big-al",
+   "name": "Big Al",
+   "team": "Tampa Bay Buccaneers",
+   "sleeper": []
+  },
+  {
+   "id": "j-d",
+   "name": "J.D.",
+   "team": "Oakland Raiders",
+   "sleeper": []
+  },
+  {
+   "id": "unkownuser",
+   "name": "UnkownUser",
+   "team": "Miami Dolphins",
+   "sleeper": []
+  },
+  {
+   "id": "leon",
+   "name": "Leon",
+   "team": "Buffalo Bills",
+   "sleeper": []
+  },
+  {
+   "id": "jordan",
+   "name": "Jordan",
+   "team": "New York Jets",
+   "sleeper": []
+  },
+  {
+   "id": "tim",
+   "name": "Tim",
+   "team": "Washington Commanders",
+   "sleeper": [
+    "Metztk"
+   ]
+  },
+  {
+   "id": "jimpy",
+   "name": "jimpy",
+   "team": "Minnesota Vikings",
+   "sleeper": []
+  },
+  {
+   "id": "luke",
+   "name": "Luke",
+   "team": "New York Giants",
+   "sleeper": [
+    "lukehenson1987"
+   ]
+  },
+  {
+   "id": "kevin",
+   "name": "Kevin",
+   "team": "Cincinnati Bengals",
+   "sleeper": []
+  },
+  {
+   "id": "kyle",
+   "name": "Kyle",
+   "team": "New Orleans Saints",
+   "sleeper": []
+  },
+  {
+   "id": "justin",
+   "name": "Justin",
+   "team": "Tennessee Titans",
+   "sleeper": [
+    "bennettj1087"
+   ]
+  },
+  {
+   "id": "andrew",
+   "name": "Andrew",
+   "team": "Pittsburgh Steelers",
+   "sleeper": []
+  },
+  {
+   "id": "bryan-berical",
+   "name": "Bryan Berical",
+   "team": "Detroit Lions",
+   "sleeper": []
+  },
+  {
+   "id": "adam",
+   "name": "Adam",
+   "team": "Cincinnati Bengals",
+   "sleeper": [
+    "ik1cksquirrels"
+   ]
+  },
+  {
+   "id": "steve",
+   "name": "Steve",
+   "team": "Miami Dolphins",
+   "sleeper": []
+  },
+  {
+   "id": "mike",
+   "name": "Mike",
+   "team": "Atlanta Falcons",
+   "sleeper": [
+    "GomerMan"
+   ]
+  },
+  {
+   "id": "paul",
+   "name": "Paul",
+   "team": "Denver Broncos",
+   "sleeper": [
+    "FreeApoc"
+   ]
+  },
+  {
+   "id": "eggysprimefinds",
+   "name": "EggysPrimeFinds",
+   "team": "Carolina Panthers",
+   "sleeper": []
+  },
+  {
+   "id": "bob",
+   "name": "Bob",
+   "team": "Las Vegas Raiders",
+   "sleeper": [
+    "Breadman21"
+   ]
+  },
+  {
+   "id": "matt",
+   "name": "Matt",
+   "team": "New York Jets",
+   "sleeper": []
+  },
+  {
+   "id": "jason",
+   "name": "Jason",
+   "team": "Miami Dolphins",
+   "sleeper": []
+  },
+  {
+   "id": "nick-jets",
+   "name": "Nick-Jets",
+   "team": "New York Jets",
+   "sleeper": [
+    "N1ckJohnson"
+   ]
+  },
+  {
+   "id": "blake",
+   "name": "Blake",
+   "team": "San Francisco 49ers",
+   "sleeper": [
+    "bav05002"
+   ]
+  },
+  {
+   "id": "keith",
+   "name": "Keith",
+   "team": "Carolina Panthers",
+   "sleeper": [
+    "kmosk111"
+   ]
+  },
+  {
+   "id": "joe",
+   "name": "Joe",
+   "team": "Pittsburgh Steelers",
+   "sleeper": [
+    "Middle54rekab"
+   ]
+  },
+  {
+   "id": "david",
+   "name": "David",
+   "team": "New England Patriots",
+   "sleeper": [
+    "dsomethin"
+   ]
+  }
+ ]
+}

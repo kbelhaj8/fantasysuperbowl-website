@@ -1,0 +1,40 @@
+rules_version = '2';
+// Fantasy Superbowl rule-change proposals.
+// Paste this whole file into Firebase console > Firestore Database > Rules, then click Publish.
+//
+// Anyone can read proposals and submit a new one (no login).
+// Anyone can update only the result fields (status, ballot year, votes, notes); the site
+// shows those controls only in commish mode. Nobody can delete from the site (use the console).
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /proposals/{proposalId} {
+      function okText(v, max) { return v is string && v.size() <= max; }
+      function okVotes(v) { return v == null || (v is int && v >= 0 && v <= 50); }
+      function okResults(d) {
+        return d.status in ['', 'ballot', 'passed', 'failed', 'tabled', 'withdrawn', 'removed']
+          && (d.ballot == null || (d.ballot is int && d.ballot >= 2006 && d.ballot <= 2100))
+          && okVotes(d.votesFor) && okVotes(d.votesAgainst)
+          && okText(d.notes, 1000);
+      }
+
+      allow read: if true;
+
+      allow create: if request.resource.data.keys().hasOnly(['title', 'details', 'by', 'status', 'ballot', 'votesFor', 'votesAgainst', 'notes'])
+        && request.resource.data.keys().hasAll(['title', 'details', 'by', 'status', 'ballot', 'votesFor', 'votesAgainst', 'notes'])
+        && okText(request.resource.data.title, 200) && request.resource.data.title.size() > 0
+        && okText(request.resource.data.details, 2000)
+        && okText(request.resource.data.by, 60) && request.resource.data.by.size() > 0
+        && request.resource.data.status == ''
+        && request.resource.data.ballot == null
+        && request.resource.data.votesFor == null
+        && request.resource.data.votesAgainst == null
+        && request.resource.data.notes == '';
+
+      allow update: if request.resource.data.diff(resource.data).affectedKeys()
+          .hasOnly(['status', 'ballot', 'votesFor', 'votesAgainst', 'notes'])
+        && okResults(request.resource.data);
+
+      allow delete: if false;
+    }
+  }
+}

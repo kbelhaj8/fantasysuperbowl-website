@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Power Rankings · Fantasy Superbowl League</title>
+  <meta name="description" content="All-time, last 10, last 5 and weighted power rankings for the Fantasy Superbowl league.">
+  <link rel="icon" href="assets/img/superbowlicon2.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script src="assets/js/theme.js"></script>
+</head>
+<body data-page="rankings">
+  <header id="site-header"></header>
+  <main>
+    <div class="wrap" id="app">
+      <div class="page-title"><h1>Power rankings</h1><p>Teams earn points for where they finish each season. Only playoff teams score. Every ranking below is calculated automatically from the final standings.</p></div>
+      <div class="controls"><div class="seg" role="group" aria-label="Ranking type" id="mode"></div><label class="ctl">Through season <select id="asof"></select></label></div>
+      <p class="muted" id="mode-desc"></p>
+      <div id="table"></div>
+      <section class="section" style="margin-top:2rem"><div class="grid grid-2"><div class="card"><h3>Points per finish</h3><div id="points-table"></div></div>
+      <div class="card"><h3>How the rankings work</h3><ul class="prose" style="padding-left:1.1rem;margin:0">
+        <li><strong>All-time:</strong> every season since records began (2008).</li>
+        <li><strong>Last 10 / Last 5:</strong> only the most recent 10 or 5 completed seasons.</li>
+        <li><strong>Weighted:</strong> the latest season counts 100%, the one before 90%, and so on down to 10% for the 10th season back. Older seasons don’t count.</li>
+        <li><strong>Change:</strong> how much the score moved since the previous season’s rankings.</li>
+        <li><strong>Win %:</strong> career regular-season win percentage.</li></ul></div></div></section>
+    </div>
+  </main>
+  <footer id="site-footer"></footer>
+  <script src="data/league.js"></script>
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/widgets.js"></script>
+  <script src="assets/js/rankings.js"></script>
+</body>
+</html>
