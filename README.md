@@ -14,6 +14,7 @@ https://www.fantasysuperbowl.link/.
 | `drafts.html` | Draft boards and keepers (Sleeper era) |
 | `rules.html` | Bylaws, dues and payouts, scoring settings |
 | `rule-changes.html` | Submit rule-change ideas and track them through the offseason vote |
+| `waitlist.html` | Anyone can add themselves to the new-member waitlist; shows name, referred by and date added |
 
 ## Where the data lives
 - `data/source/league.json`: league settings and the **manager list** (display names, franchise team, Sleeper usernames). Edit this to rename a manager or add a new one.
@@ -66,6 +67,17 @@ commish mode could change results; nobody can delete anything from the site. Tha
 If it ever becomes a problem, ask for real commissioner login (Firebase Auth) to be added.
 
 Until Firebase is connected, the page shows clearly marked example proposals.
+
+## Waitlist
+`waitlist.html` uses the same Firebase project as rule changes (collection `waitlist`, settings in
+`data/rule-changes.js`). The rules for both collections are in `tools/firestore.rules`; after changing that file,
+paste the whole thing into Firebase console > Firestore Database > Rules and click **Publish**.
+
+- Anyone can add a name and an optional "referred by". The date added is the server's timestamp.
+- People on the list are shown in sign-up order, numbered.
+- In commish mode (`?commish=1`, same switch as rule changes) each row gets a Status menu:
+  **Waiting**, **Joined the league** (moves them to a "Joined" list) or **Removed** (hidden from everyone else;
+  use it for spam and duplicates). Nothing can be deleted from the site; use the Firebase console for that.
 
 ## Light and dark mode
 The site opens in light mode. The ☾ / ☀ button in the header switches to dark mode and remembers the choice

@@ -156,6 +156,7 @@
     ["drafts.html", "Drafts", "drafts"],
     ["rules.html", "Rules", "rules"],
     ["rule-changes.html", "Rule Changes", "proposals"],
+    ["waitlist.html", "Waitlist", "waitlist"],
   ];
   function layout() {
     const page = document.body.dataset.page;

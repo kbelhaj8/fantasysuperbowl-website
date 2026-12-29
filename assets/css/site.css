@@ -147,6 +147,18 @@ tr.divider td { border-top: 2px dashed var(--border); }
 .barcell .bar { flex: 1; height: 8px; background: var(--surface-2); border-radius: 4px; overflow: hidden; }
 .barcell .bar i { display: block; height: 100%; background: var(--accent); border-radius: 0 4px 4px 0; }
 .barcell .val { min-width: 3.5rem; text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+/* Home-page rankings card: fit a phone screen without sideways scrolling */
+.compact-ranks td:nth-child(2) { white-space: nowrap; }
+@media (max-width: 560px) {
+  .compact-ranks td { padding: .55rem .35rem; }
+  .compact-ranks .barcell { min-width: 0; gap: .4rem; }
+  .compact-ranks .barcell .bar { min-width: 28px; }
+  .compact-ranks .barcell .val { min-width: 0; }
+}
+@media (max-width: 420px) { .card { padding: 1rem; } }
+@media (max-width: 360px) {
+  .compact-ranks .barcell .bar { display: none; }
+}
 
 .delta { font-variant-numeric: tabular-nums; font-weight: 600; white-space: nowrap; }
 .delta.up { color: var(--up); }
@@ -270,6 +282,8 @@ a.mgr:hover { text-decoration: none; border-color: var(--accent); transform: tra
 .vote-open { display: flex; gap: 1rem 2rem; align-items: center; justify-content: space-between; flex-wrap: wrap; background: var(--live-bg); border: 1px solid var(--live-line); border-radius: var(--radius); padding: 1.25rem 1.5rem; margin-bottom: 1.5rem; }
 .vote-open h2 { margin: .4rem 0 .2rem; }
 .ballot-head { margin: 1.5rem 0 .75rem; }
+.wl-status { font: inherit; font-size: .85rem; padding: .3rem .4rem; border-radius: 6px; border: 1px solid var(--border); background: var(--bg); color: var(--text); }
+@media (max-width: 560px) { .wl-table th, .wl-table td { padding: .5rem .4rem; } .wl-table thead th { font-size: .7rem; } }
 .proposal-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: .75rem; }
 .proposal { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 1rem 1.1rem; display: flex; flex-direction: column; gap: .5rem; border-left: 4px solid var(--border); }
 .proposal h3 { margin: 0; font-size: 1.2rem; }

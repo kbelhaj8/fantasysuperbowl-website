@@ -33,7 +33,7 @@
     // Top 5 weighted power rankings
     const rk = rankings(latestYear, "weighted").slice(0, 5);
     const max = rk[0]?.score || 1;
-    $("#top-ranks").innerHTML = `<table class="data"><tbody>${rk.map((r) => `<tr>
+    $("#top-ranks").innerHTML = `<table class="data compact-ranks"><tbody>${rk.map((r) => `<tr>
         <td class="rank">${r.rank}</td><td>${mgrLink(r.id)}</td>
         <td><div class="barcell"><div class="bar"><i style="width:${(r.score / max) * 100}%"></i></div><span class="val">${fmt(r.score)}</span></div></td>
         <td class="num">${delta(r.change)}</td></tr>`).join("")}</tbody></table>
